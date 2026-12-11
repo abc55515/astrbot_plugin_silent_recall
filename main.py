@@ -16,7 +16,7 @@ from astrbot.api.message_components import Reply
     "astrbot_plugin_silent_recall",
     "abc55515",
     "纯文本指令，仅限插件白名单成员使用，静默撤回被回复的消息",
-    "1.0.1"
+    "1.0.2"
 )
 class SilentRecallPlugin(Star):
     def __init__(self, context: Context):
